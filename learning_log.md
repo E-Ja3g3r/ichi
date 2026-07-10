@@ -8,4 +8,5 @@ Learning Git & Version Control to track my work.
 - Push my work to Github
 
 ## What's New
-Git tracks changes to files over time.
+- Git is like a time machine for your files.
+- Every commit is a snapshot you can go back to.
